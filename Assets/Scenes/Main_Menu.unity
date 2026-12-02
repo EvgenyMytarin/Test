@@ -555,7 +555,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 306.9, y: 65.3}
-  m_SizeDelta: {x: 168.6738, y: 48.7932}
+  m_SizeDelta: {x: 168.6738, y: 69.57}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1012474459
 MonoBehaviour:
@@ -590,7 +590,9 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Created by: TyrnaDO Based on courses @ GameDevHQ'
+  m_Text: 'Created by: TyrnaDO Based on courses @ GameDevHQ
+
+    Version: GIT'
 --- !u!222 &1012474460
 CanvasRenderer:
   m_ObjectHideFlags: 0
